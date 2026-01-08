@@ -38,7 +38,7 @@ Complete guide to setup a Laravel application with Nginx, MySQL using Docker Com
     │   ├── nginx
     │   └── php
     ├── docker-compose.yml
-    ├── laravel-README.md
+    ├── laravel.md
     ├── package.json
     ├── phpunit.xml
     ├── public
